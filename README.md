@@ -92,3 +92,8 @@ This project provides technical workflow support, not legal advice. A human must
 ## Retention and deletion
 
 See [docs/retention-and-deletion-policy.md](docs/retention-and-deletion-policy.md) for the lifecycle and limitations of transient build data, evidence, artifacts, logs, Docker resources, caches, and hosted CI records. USC performs scoped application cleanup but does not claim physical secure erasure or automatic expiry of caller-retained evidence and artifacts.
+
+## Governance
+
+- [Project Governance](docs/governance/PROJECT_GOVERNANCE.md)
+- [Inherited KONAM and KAP Policies](docs/governance/INHERITED_POLICIES.md)
